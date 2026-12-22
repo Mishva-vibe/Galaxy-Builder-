@@ -1,45 +1,50 @@
 # 🌌 Galaxy Builder – 2D Galaxy Simulator
 
-An interactive 2D galaxy simulation where users can explore space, create planets, and build their own planetary systems.
+A Java-based interactive 2D galaxy simulation where users can create planets, explore planetary systems, and visualize orbital movement.
 
 ## 📖 About the Project
 
-Galaxy Builder is a web-based project designed to create a simple and interactive space simulation.
+Galaxy Builder is a desktop-based space simulation project developed using Java.
 
-Users will be able to add planets, explore their orbits, and interact with a virtual galaxy. The project aims to combine creativity, programming, and basic astronomy concepts.
+The project allows users to explore a virtual galaxy, create planets, and observe their movement around a star.
+
+It combines Java programming, Object-Oriented Programming (OOP), graphics, and basic mathematical concepts to create an interactive mini-universe.
 
 ## ✨ Planned Features
 
-- 🌟 Interactive galaxy space environment
-- 🪐 Add and create planets
+- 🌟 Interactive galaxy environment
+- 🪐 Create and add planets
 - ☀️ Create planetary systems
-- 🌀 Display planetary orbits
+- 🌀 Visualize planetary orbits
 - ⏸️ Pause and resume simulation
 - ⏩ Control simulation speed
 - 📊 Display basic planet information
 
 ## 🛠️ Technologies Used
 
-- **HTML5** – Structure of the website
-- **CSS3** – Styling and visual design
-- **JavaScript** – Simulation logic and interactivity
-- **HTML Canvas** – Drawing stars, planets, and orbits
-- **Git & GitHub** – Version control and project management
+- **Java** – Core programming language
+- **Java Swing** – Graphical User Interface (GUI)
+- **Java 2D Graphics** – Drawing stars, planets, and orbits
+- **Object-Oriented Programming** – Organizing the project
+- **Git & GitHub** – Version control
 
 ## 🚀 Project Status
 
 **Currently in Development**
 
-This project is being developed step by step. New features will be added as development progresses.
+The project is being developed step by step. Features will be implemented and improved throughout development.
 
-## 🎯 Project Goal
+## 🎯 Project Goals
 
-To build an interactive mini-universe that helps users understand planetary motion and basic space simulation through programming.
+- Learn Java GUI development.
+- Understand 2D graphics and animation.
+- Apply OOP concepts in a practical project.
+- Explore basic planetary motion through simulation.
 
 ## 👩‍💻 Developer
 
-Created as a learning project to explore web development, JavaScript, and space simulation.
+Developed as a Java learning project focused on programming, graphics, and space exploration.
 
 ---
 
-⭐ If you find this project interesting, feel free to explore the repository!
+⭐ Explore the project and follow its development!
